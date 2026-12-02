@@ -1,0 +1,4 @@
+# Patient data must not be published
+*.csv
+*.xlsx
+__pycache__/
