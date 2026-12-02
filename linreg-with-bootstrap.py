@@ -28,7 +28,7 @@ if __name__ == '__main__':
     SEED = 0
     # Outcomes that are z-standardised (mean 0, SD 1) before fitting
     standardise_outcomes = ['CBS at Discharge', 'CBS at Admission']
-    n_bootstraps = 10000
+    n_bootstraps = 1000
 
     df = pd.read_csv('N193_volume_261022_corr.csv', delimiter=',', index_col='Code', encoding='utf-8-sig')
 
