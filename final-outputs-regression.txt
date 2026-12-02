@@ -1,4 +1,0 @@
-*** Running Experiment 1 with:
- - Outcome: CBS at Discharge
- - Predictors: ['CBS at Admission', 'GFD', 'Age', 'Sex', 'NIHSS', 'Lesion Volume', 'Length of Stay']
- - Patients: all
